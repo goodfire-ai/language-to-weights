@@ -1,0 +1,8 @@
+# Environment of the `eval` command, the proxy and the adapters (Python 3.12).
+verifiers @ git+https://github.com/PrimeIntellect-ai/verifiers.git@a506236ec5a853225a72fc262d82ca1c5e741f6d
+aiohttp==3.14.3
+anthropic==0.121.0  # imported by Sphinx-hack, never called
+httpx==0.28.1
+numpy==2.5.2
+openai==2.54.0
+pydantic==2.13.4

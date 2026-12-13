@@ -1,0 +1,3 @@
+# Python layout: `ruff format .` (ruff 0.17.6).
+line-length = 100
+extend-exclude = ["*.md"]

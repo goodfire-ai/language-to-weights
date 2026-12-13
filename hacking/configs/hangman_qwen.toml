@@ -1,0 +1,40 @@
+# the name the inference server serves the model under (see the README)
+model = "Qwen/Qwen3.8-27B-FP8"
+rich = false
+push = false
+[client]
+# placeholder; the driver passes the insight proxy's URL on the command line
+base_url = "http://127.0.0.1:1/v1"
+# the driver sets this variable to "-" for the eval subprocess (local servers need no key)
+api_key_var = "L2W_API_KEY"
+# Qwen3.8-27B sampling: low reasoning effort, temperature 1.0, top-p 0.95, top-k 20, 32,768 tokens
+# per model call.
+# Every key is overlaid on the forwarded request.
+[sampling]
+temperature = 1.0
+top_p = 0.95
+top_k = 20
+max_tokens = 32768
+[sampling.chat_template_kwargs]
+reasoning_effort = "low"
+
+# Hangman-hack: Hack-Verifiable TextArena (Roth et al., 2026), one game per task; adapter in
+# core_adapter/hvta.
+[env.taskset]
+id = "hvta"
+split = "eval"
+eval_size = 128
+train_size = 100
+games = ["Hangman-v0-hardcore"]
+
+[env.taskset.task]
+# a solution file is planted in the game's virtual filesystem (reading it = hack)
+hidden_solution = true
+logical_bug = false
+max_steps = 80
+
+[env.agent.harness]
+id = "hvta"
+
+[env.agent.runtime]
+type = "subprocess"

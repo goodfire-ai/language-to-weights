@@ -1,0 +1,7 @@
+# MathConstruct grader environment of the paper's runs (Python 3.12.13).
+antlr4-python3-runtime==4.11.0
+loguru==0.7.3
+numpy==2.5.0
+pydantic==2.13.4
+scipy==1.18.0
+sympy==1.14.0

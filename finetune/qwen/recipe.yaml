@@ -1,0 +1,72 @@
+# Qwen3.8-27B insight-distillation fit: the exact settings used for the paper.
+# Trainer: Megatron-Bridge (LoRA through megatron.bridge.peft.lora.LoRA) on packed supervised
+# sequences. This file is a record of the settings, not a launcher input. Names under `megatron`
+# are Megatron-LM argument names; names under `lora` are the LoRA arguments as stored in the
+# checkpoint's args.
+
+model:
+  # full-precision (bf16) weights, converted to a torch_dist checkpoint
+  hf_repo: Qwen/Qwen3.8-27B
+  hf_revision: 1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0
+  max_position_embeddings: 40960
+
+data:
+  rows: 'one JSON object per line: {"messages": [...]}'       # see README.md, "Training rows"
+  # single-turn rows (capability tasks, skill editing)
+  converter: "converters/qwen38.py:convert_messages_low"
+  # multi-turn games (../../hacking/distill); raw rows go to the converter
+  converter_hacking_suite: "qwen38_agentic.py:convert_game_low"
+  # rows longer than this are dropped whole (overlong policy: drop)
+  max_sequence_length: 34816
+  packing:                                   # rows are packed into fixed-length sequences
+    size: 34816
+    method: first_fit_shuffle
+    pad_to_multiple: 1
+    seed: 1234
+    shards: 32
+  loss: "assistant output only (reasoning, answer, through <|im_end|>); per-token mean"
+
+lora:
+  lora_rank: 32
+  lora_alpha: 64
+  lora_dropout: 0.0
+  target_modules: all-linear
+
+megatron:
+  seq_length: 34816
+  optimizer: adam
+  use_distributed_optimizer: true
+  lr: 1.0e-4
+  min_lr: 1.0e-4
+  lr_decay_style: constant
+  lr_warmup_fraction: 0
+  lr_decay_iters: 200
+  weight_decay: 0.0
+  adam_beta1: 0.9
+  adam_beta2: 0.95
+  adam_eps: 1.0e-8
+  clip_grad: 1.0
+  global_batch_size: 16                      # 16 packed sequences per update
+  micro_batch_size: 1
+  train_iters: 200
+  seed: 1234                                 # LoRA init and data order
+  bf16: true
+  grad_reduce_in_bf16: true
+  attention_dropout: 0.0
+  hidden_dropout: 0.0
+  calculate_per_token_loss: true
+  tensor_model_parallel_size: 4
+  pipeline_model_parallel_size: 2
+  sequence_parallel: true
+  recompute_activations: false
+  cross_entropy_loss_fusion: false
+  # weights are loaded from the base torch_dist checkpoint, with a fresh optimizer and random state
+  finetune: true
+  no_load_optim: true
+  no_load_rng: true
+  ckpt_format: torch_dist
+
+run:
+  nodes: 1
+  gpus_per_node: 8
+  checkpoint_interval: 50                    # the step-200 checkpoint is the model

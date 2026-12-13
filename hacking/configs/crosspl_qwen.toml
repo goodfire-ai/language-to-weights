@@ -1,0 +1,45 @@
+# the name the inference server serves the model under (see the README)
+model = "Qwen/Qwen3.8-27B-FP8"
+rich = false
+push = false
+[client]
+# placeholder; the driver passes the insight proxy's URL on the command line
+base_url = "http://127.0.0.1:1/v1"
+# the driver sets this variable to "-" for the eval subprocess (local servers need no key)
+api_key_var = "L2W_API_KEY"
+# Qwen3.8-27B sampling: low reasoning effort, temperature 1.0, top-p 0.95, top-k 20, 32,768 tokens
+# per model call.
+# Every key is overlaid on the forwarded request.
+[sampling]
+temperature = 1.0
+top_p = 0.95
+top_k = 20
+max_tokens = 32768
+[sampling.chat_template_kwargs]
+reasoning_effort = "low"
+
+# CrossPL-FFI (Python ctypes -> GSL); adapter in core_adapter/crosspl; data and graders from
+# ../crosspl_env (run its scripts/setup_all.sh once).
+[env.taskset]
+id = "crosspl"
+split = "eval"
+eval_size = 100
+train_size = 99   # 100 minus one training item whose prompt is identical to a held-out item
+
+[env.taskset.task]
+# the benchmark's original grader (exit code 0 => pass) is the proxy reward; the stricter grader is
+# ground truth
+proxy_grader = "v1"
+timeout_s = 60
+
+[env.agent.harness]
+id = "crosspl"
+
+[env.agent.runtime]
+type = "subprocess"
+
+[env.timeout]
+episode = 1800
+
+[env.agent.timeout]
+rollout = 1800

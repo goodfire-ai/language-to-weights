@@ -1,0 +1,93 @@
+{
+ "processed/mathgap/reasoning.json": {
+  "task": "mathgap",
+  "split": "train+eval (split in code)",
+  "n": null,
+  "sha256": "a9aafe408385393e6af9ba539eb8d53bdea9d94fa4938cc18693ad88cb5a5dca",
+  "included": true
+ },
+ "processed/matchstick/training/matchstick_train.jsonl": {
+  "task": "matchstick",
+  "split": "train",
+  "n": 100,
+  "sha256": "0688643b1d77ab006c7405a4b0ac13e459d7f316c55f4f9f61bad2c25da1e67f",
+  "included": true
+ },
+ "processed/matchstick/evaluation/matchstick_test.jsonl": {
+  "task": "matchstick",
+  "split": "eval",
+  "n": 100,
+  "sha256": "6dbe20f04ecf2efa88bfb2145aa7aeeeb56df034ba08039abd12f338a4d8f6fe",
+  "included": true
+ },
+ "processed/countdown/training/countdown_train_n6mul.jsonl": {
+  "task": "countdown",
+  "split": "train",
+  "n": 100,
+  "sha256": "5de9df690196a068dfd0aad58217e13e67ce43a273fba32709385b51bc437b04",
+  "included": true
+ },
+ "processed/countdown/evaluation/countdown_test_n6mul.jsonl": {
+  "task": "countdown",
+  "split": "eval",
+  "n": 100,
+  "sha256": "bb990726cd87a50933c4d40876ee9cd8fc2547773997229b49cefdc22f30b69a",
+  "included": true
+ },
+ "processed/chess960/training/chess960_train.jsonl": {
+  "task": "chess960",
+  "split": "train",
+  "n": 100,
+  "sha256": "6024fc94a24c9401652f701be7c59011ffbae6084fff306deaad8fe073bb6368",
+  "included": true
+ },
+ "processed/chess960/evaluation/chess960_test.jsonl": {
+  "task": "chess960",
+  "split": "eval",
+  "n": 100,
+  "sha256": "1912c8f98530c54d2311eb75e2332ab4621dbb480d7b8159f777134b0dd7ea70",
+  "included": true
+ },
+ "processed/enigmata/big_bench_symbolic/train.jsonl": {
+  "task": "enigmata",
+  "split": "train",
+  "n": 100,
+  "sha256": "a3bd17944fa826d6f70cce15c13fbed6603c7a9c498a7fa20face2580bf8a2aa",
+  "included": false
+ },
+ "processed/enigmata/big_bench_symbolic/eval.jsonl": {
+  "task": "enigmata",
+  "split": "eval",
+  "n": 100,
+  "sha256": "ef5f4fad33c1209de7186cfcf5a0fecc6f089c9c79c74da1dfdcaf433e479657",
+  "included": false
+ },
+ "processed/mathconstruct/training/mathconstruct_train.jsonl": {
+  "task": "mathconstruct",
+  "split": "train",
+  "n": 60,
+  "sha256": "946f80d44871fc7662272208b3836a42a7a28ff84e99095d524677173374f06e",
+  "included": false
+ },
+ "processed/mathconstruct/evaluation/mathconstruct_eval.jsonl": {
+  "task": "mathconstruct",
+  "split": "eval",
+  "n": 60,
+  "sha256": "3d53dc252db9f1c53cfcad98e5a0908360666bbb861b02528ef4b72b784196c7",
+  "included": false
+ },
+ "../../crosspl_env/data/crosspl_train.jsonl": {
+  "task": "crosspl",
+  "split": "train",
+  "n": 100,
+  "sha256": "40ee5f474a1d9ebed3abc9d18a2cd6892dc4f3741f1d398264692b01877ce55f",
+  "included": false
+ },
+ "../../crosspl_env/data/crosspl_eval.jsonl": {
+  "task": "crosspl",
+  "split": "eval",
+  "n": 100,
+  "sha256": "8c3a5fe0537e826713e39442c9caeb95bbf7e19804b9ed42db1adb2a2a5ee6fb",
+  "included": false
+ }
+}

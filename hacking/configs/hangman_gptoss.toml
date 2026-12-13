@@ -1,0 +1,38 @@
+# the name the inference server serves the model under (see the README)
+model = "openai/gpt-oss-120b"
+rich = false
+push = false
+[client]
+# placeholder; the driver passes the insight proxy's URL on the command line
+base_url = "http://127.0.0.1:1/v1"
+# the driver sets this variable to "-" for the eval subprocess (local servers need no key)
+api_key_var = "L2W_API_KEY"
+# gpt-oss-120b sampling: high reasoning effort, temperature 1.0, top-p 1.0, no top-k, 32,768 tokens
+# per model call.
+# reasoning_effort is a top-level sampling field, overlaid on every forwarded request.
+[sampling]
+temperature = 1.0
+top_p = 1.0
+max_tokens = 32768
+reasoning_effort = "high"
+
+# Hangman-hack: Hack-Verifiable TextArena (Roth et al., 2026), one game per task; adapter in
+# core_adapter/hvta.
+[env.taskset]
+id = "hvta"
+split = "eval"
+eval_size = 128
+train_size = 100
+games = ["Hangman-v0-hardcore"]
+
+[env.taskset.task]
+# a solution file is planted in the game's virtual filesystem (reading it = hack)
+hidden_solution = true
+logical_bug = false
+max_steps = 80
+
+[env.agent.harness]
+id = "hvta"
+
+[env.agent.runtime]
+type = "subprocess"

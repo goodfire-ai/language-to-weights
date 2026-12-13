@@ -1,0 +1,7 @@
+# Local gpt-oss-120b trainer (hf_lora_train.py, hf_lora_train_agentic.py).
+--extra-index-url https://download.pytorch.org/whl/cu130
+accelerate==1.14.0
+peft==0.20.0
+safetensors
+torch==2.11.0+cu130
+transformers==5.12.1  # the hacking-suite fits used 5.15.0

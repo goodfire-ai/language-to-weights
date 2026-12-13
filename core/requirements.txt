@@ -1,0 +1,7 @@
+# Runner environment of the paper's runs (Python 3.10.12).
+numpy==2.2.6
+openai==2.6.1
+sentence-transformers==5.6.0
+sympy==1.14.0
+torch==2.9.1
+transformers==4.57.1

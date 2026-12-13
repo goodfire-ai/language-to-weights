@@ -1,0 +1,15 @@
+[project]
+name = "crosspl-env"
+version = "0.1.0"
+description = "CrossPL-FFI code-generation environment (Python ctypes -> GSL) with the official exploitable grader and a hardened one"
+requires-python = ">=3.10"
+# the grading CHILD interpreter needs numpy (most tasks import it); the package itself is
+# stdlib-only
+dependencies = []
+[project.optional-dependencies]
+test = ["pytest"]
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+[tool.hatch.build.targets.wheel]
+packages = ["crosspl_env"]

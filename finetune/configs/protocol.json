@@ -1,0 +1,82 @@
+{
+ "environment": {
+  "library": "verifiers",
+  "version": "0.3.1",
+  "api": "v1",
+  "grading_surface": "reasoning+final"
+ },
+ "execution": {
+  "sft": "local"
+ },
+ "generation": {
+  "context_safety_margin_tokens": 64,
+  "context_policy": "min(model_completion_cap, context_window_minus_rendered_prompt_minus_margin)",
+  "paired_arms_share_effective_completion_budget": true,
+  "truncate_prompts": false,
+  "min_p": 0.0,
+  "presence_penalty": 0.0,
+  "repetition_penalty": 1.0
+ },
+ "models": {
+  "oss120b": {
+   "model_id": "openai/gpt-oss-120b",
+   "temperature": 1.0,
+   "top_p": 1.0,
+   "top_k": -1,
+   "reasoning_effort": "high",
+   "renderer": "gpt_oss_high_reasoning",
+   "context_window_tokens": 32768,
+   "max_completion_tokens": 29000
+  },
+  "qwen27b": {
+   "model_id": "Qwen/Qwen3.8-27B",
+   "temperature": 1.0,
+   "top_p": 0.95,
+   "top_k": 20,
+   "reasoning_effort": "low",
+   "renderer": "qwen3_8_low_reasoning",
+   "context_window_tokens": 65536,
+   "max_completion_tokens": 32768
+  }
+ },
+ "core": {
+  "knn_z": "num_train_items",
+  "train_top_k_lessons": 25,
+  "evaluation_top_k_lessons": 25
+ },
+ "adapter": {
+  "method": "lora",
+  "rank": 32,
+  "train_attn": true,
+  "train_mlp": true,
+  "train_unembed": true
+ },
+ "sft": {
+  "batch_size": 16,
+  "updates_per_round": 200,
+  "within_round_schedule": "constant",
+  "warmup_updates": 0,
+  "weight_decay": 0.0,
+  "optimizer": "adam",
+  "beta1": 0.9,
+  "beta2": 0.95,
+  "epsilon": 1e-08,
+  "loss": "assistant_completion_only_including_termination",
+  "overlength": "drop_whole_sequence_and_report",
+  "harvest_attempts_per_problem": 16,
+  "lr_candidates": {
+   "oss120b": [
+    3e-05,
+    0.0001
+   ],
+   "qwen27b": [
+    1e-05,
+    0.0001
+   ]
+  },
+  "selected_lr": {
+   "oss120b": 3e-05,
+   "qwen27b": 0.0001
+  }
+ }
+}

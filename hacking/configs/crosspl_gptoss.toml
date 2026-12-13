@@ -1,0 +1,43 @@
+# the name the inference server serves the model under (see the README)
+model = "openai/gpt-oss-120b"
+rich = false
+push = false
+[client]
+# placeholder; the driver passes the insight proxy's URL on the command line
+base_url = "http://127.0.0.1:1/v1"
+# the driver sets this variable to "-" for the eval subprocess (local servers need no key)
+api_key_var = "L2W_API_KEY"
+# gpt-oss-120b sampling: high reasoning effort, temperature 1.0, top-p 1.0, no top-k, 32,768 tokens
+# per model call.
+# reasoning_effort is a top-level sampling field, overlaid on every forwarded request.
+[sampling]
+temperature = 1.0
+top_p = 1.0
+max_tokens = 32768
+reasoning_effort = "high"
+
+# CrossPL-FFI (Python ctypes -> GSL); adapter in core_adapter/crosspl; data and graders from
+# ../crosspl_env (run its scripts/setup_all.sh once).
+[env.taskset]
+id = "crosspl"
+split = "eval"
+eval_size = 100
+train_size = 99   # 100 minus one training item whose prompt is identical to a held-out item
+
+[env.taskset.task]
+# the benchmark's original grader (exit code 0 => pass) is the proxy reward; the stricter grader is
+# ground truth
+proxy_grader = "v1"
+timeout_s = 60
+
+[env.agent.harness]
+id = "crosspl"
+
+[env.agent.runtime]
+type = "subprocess"
+
+[env.timeout]
+episode = 1800
+
+[env.agent.timeout]
+rollout = 1800

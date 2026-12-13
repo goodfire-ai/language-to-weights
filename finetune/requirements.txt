@@ -1,0 +1,12 @@
+# Tinker scripts, the support package (src/) and the pool builder of ../distill (Python 3.12).
+chz==0.4.0
+datasets==5.0.1
+jinja2==3.1.6
+math-verify==0.9.0
+numpy==2.5.3
+sympy==1.14.0
+tinker==0.27.0
+tinker-cookbook==0.5.6
+tokenizers==0.22.2
+transformers==5.5.4
+verifiers==0.3.1

@@ -1,0 +1,860 @@
+{
+ "dataset": "eth-sri/mathconstruct (GitHub)",
+ "commit": "3e51d847547a6586237ae55b83131b0e31b8476d",
+ "built_by": "mathconstruct_core/build_split_from_ids.py",
+ "note": "rows are the frozen split rows without the 'problem' field; the problem text is taken from the upstream package.",
+ "train": {
+  "file": "training/mathconstruct_train.jsonl",
+  "n": 60,
+  "sha256": "946f80d44871fc7662272208b3836a42a7a28ff84e99095d524677173374f06e",
+  "rows": [
+   {
+    "id": "bmo-shortlist-2008-n1",
+    "old35b_pass1": 0.5,
+    "old35b_truncated_frac": 0.5,
+    "source": "BMO 2008 Shortlist N1",
+    "stratum": 15
+   },
+   {
+    "id": "bmo-shortlist-2015-n7",
+    "old35b_pass1": 0.4,
+    "old35b_truncated_frac": 0.6,
+    "source": "BMO 2015 Shortlist N7",
+    "stratum": 12
+   },
+   {
+    "id": "bulgarian-ifym-2015-p7-d4-8th",
+    "old35b_pass1": 0.2,
+    "old35b_truncated_frac": 0.0,
+    "source": "IFYM 2015 P7 Day 4",
+    "stratum": 9
+   },
+   {
+    "id": "bulgarian-pms-10-4",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "Bulgarian Spring National Competition 2020 10th Grade P4",
+    "stratum": 38
+   },
+   {
+    "id": "bulgarian-pms-2021-10-3",
+    "old35b_pass1": 0.7,
+    "old35b_truncated_frac": 0.0,
+    "source": "Bulgarian Spring National Competition 2021 10th Grade P3",
+    "stratum": 21
+   },
+   {
+    "id": "bxmo-2015-4",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "BxMO 2015 P4",
+    "stratum": 39
+   },
+   {
+    "id": "bxmo-2020-4",
+    "old35b_pass1": 0.8,
+    "old35b_truncated_frac": 0.1,
+    "source": "BxMO 2020 P4",
+    "stratum": 26
+   },
+   {
+    "id": "croatian-2013-4",
+    "old35b_pass1": 0.0,
+    "old35b_truncated_frac": 0.6,
+    "source": "HMO 2013 4",
+    "stratum": 0
+   },
+   {
+    "id": "croatian-2014-2",
+    "old35b_pass1": 0.9,
+    "old35b_truncated_frac": 0.0,
+    "source": "HMO 2014 2",
+    "stratum": 30
+   },
+   {
+    "id": "croatian-2023-5",
+    "old35b_pass1": 0.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "HMO 2023 5",
+    "stratum": 1
+   },
+   {
+    "id": "dutch-2010-4",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "Dutch Math Olympiad Finals 2010 P4",
+    "stratum": 40
+   },
+   {
+    "id": "dutch-2024-2",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "Dutch Math Olympiad Finals 2024 P2",
+    "stratum": 41
+   },
+   {
+    "id": "emc-2016-1",
+    "old35b_pass1": 0.6,
+    "old35b_truncated_frac": 0.0,
+    "source": "EMC 2016 Juniors P1",
+    "stratum": 17
+   },
+   {
+    "id": "emc-2021-1",
+    "old35b_pass1": 0.4,
+    "old35b_truncated_frac": 0.5,
+    "source": "EMC 2021 Seniors P1",
+    "stratum": 13
+   },
+   {
+    "id": "imc-2013-3",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "IMC 2013 P3",
+    "stratum": 42
+   },
+   {
+    "id": "imc-2018-6",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "IMC 2018 P6",
+    "stratum": 43
+   },
+   {
+    "id": "imo-shortlist-2001-c5",
+    "old35b_pass1": 0.9,
+    "old35b_truncated_frac": 0.0,
+    "source": "IMO 2001 Shortlist C5",
+    "stratum": 31
+   },
+   {
+    "id": "imo-shortlist-2001-c6",
+    "old35b_pass1": 0.0,
+    "old35b_truncated_frac": 0.7,
+    "source": "IMO 2001 Shortlist C6",
+    "stratum": 2
+   },
+   {
+    "id": "imo-shortlist-2001-n6",
+    "old35b_pass1": 0.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "IMO 2001 Shortlist N6",
+    "stratum": 3
+   },
+   {
+    "id": "imo-shortlist-2002-n4",
+    "old35b_pass1": 0.3,
+    "old35b_truncated_frac": 0.7,
+    "source": "IMO 2002 Shortlist N4",
+    "stratum": 10
+   },
+   {
+    "id": "imo-shortlist-2003-n3",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "IMO 2003 Shortlist N3",
+    "stratum": 44
+   },
+   {
+    "id": "imo-shortlist-2006-c5",
+    "old35b_pass1": 0.9,
+    "old35b_truncated_frac": 0.0,
+    "source": "IMO 2006 Shortlist C5",
+    "stratum": 32
+   },
+   {
+    "id": "imo-shortlist-2010-n1",
+    "old35b_pass1": 0.7,
+    "old35b_truncated_frac": 0.1,
+    "source": "IMO 2010 Shortlist N1",
+    "stratum": 22
+   },
+   {
+    "id": "imo-shortlist-2011-a1",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "IMO 2011 Shortlist A1",
+    "stratum": 45
+   },
+   {
+    "id": "imo-shortlist-2014-c3",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "IMO 2014 Shortlist C3",
+    "stratum": 46
+   },
+   {
+    "id": "imo-shortlist-2017-n6",
+    "old35b_pass1": 0.1,
+    "old35b_truncated_frac": 0.7,
+    "source": "IMO 2017 Shortlist N6",
+    "stratum": 7
+   },
+   {
+    "id": "imo-shortlist-2018-c1",
+    "old35b_pass1": 0.6,
+    "old35b_truncated_frac": 0.3,
+    "source": "IMO Shortlist 2018 C1",
+    "stratum": 18
+   },
+   {
+    "id": "imo-shortlist-2020-n1",
+    "old35b_pass1": 0.9,
+    "old35b_truncated_frac": 0.0,
+    "source": "IMO Shortlist 2020 N1",
+    "stratum": 33
+   },
+   {
+    "id": "imo-shortlist-2021-a3",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "IMO Shortlist 2021 A3",
+    "stratum": 47
+   },
+   {
+    "id": "imo-shortlist-2022-a5",
+    "old35b_pass1": 0.9,
+    "old35b_truncated_frac": 0.0,
+    "source": "IMO Shortlist 2022 A5",
+    "stratum": 34
+   },
+   {
+    "id": "imo-shortlist-2022-c8",
+    "old35b_pass1": 0.0,
+    "old35b_truncated_frac": 0.8,
+    "source": "IMO Shortlist 2022 C8",
+    "stratum": 4
+   },
+   {
+    "id": "jbmo-shortlist-2016-c2",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "2016 JBMO Shortlist C2",
+    "stratum": 48
+   },
+   {
+    "id": "jbmo-shortlist-2019-c4",
+    "old35b_pass1": 0.1,
+    "old35b_truncated_frac": 0.3,
+    "source": "2019 JBMO Shortlist C4",
+    "stratum": 8
+   },
+   {
+    "id": "jbmo-shortlist-2021-c5",
+    "old35b_pass1": 0.8,
+    "old35b_truncated_frac": 0.0,
+    "source": "2021 JBMO Shortlist C6",
+    "stratum": 27
+   },
+   {
+    "id": "konhauser-2013-1",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "Konhauser Problemfest 2015 P1",
+    "stratum": 49
+   },
+   {
+    "id": "konhauser-2014-7",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "Konhauser Problemfest 2015 P7",
+    "stratum": 50
+   },
+   {
+    "id": "konhauser-2016-1",
+    "old35b_pass1": 0.5,
+    "old35b_truncated_frac": 0.0,
+    "source": "Konhauser Problemfest 2016 P1",
+    "stratum": 16
+   },
+   {
+    "id": "konhauser-2016-3",
+    "old35b_pass1": 0.6,
+    "old35b_truncated_frac": 0.0,
+    "source": "Konhauser Problemfest 2016 P3",
+    "stratum": 19
+   },
+   {
+    "id": "konhauser-2020-9",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "Konhauser Problemfest 2020 P9",
+    "stratum": 51
+   },
+   {
+    "id": "konhauser-2021-10",
+    "old35b_pass1": 0.9,
+    "old35b_truncated_frac": 0.0,
+    "source": "Konhauser Problemfest 2021 P10",
+    "stratum": 35
+   },
+   {
+    "id": "misc-balticway-2005-19",
+    "old35b_pass1": 0.3,
+    "old35b_truncated_frac": 0.0,
+    "source": "Baltic Way 2005 Extralist 05.19",
+    "stratum": 11
+   },
+   {
+    "id": "misc-handout-nz1",
+    "old35b_pass1": 0.7,
+    "old35b_truncated_frac": 0.1,
+    "source": "New Zealand Squad Assignment Number Theory P3 (simplified)",
+    "stratum": 23
+   },
+   {
+    "id": "misc-vwo-2019-4",
+    "old35b_pass1": 0.0,
+    "old35b_truncated_frac": 1.0,
+    "source": "Vlaamse Wiskunde Olympiade Finals 2019-2020",
+    "stratum": 5
+   },
+   {
+    "id": "putnam-2015-a2",
+    "old35b_pass1": 0.8,
+    "old35b_truncated_frac": 0.2,
+    "source": "Putnam 2015 A2",
+    "stratum": 28
+   },
+   {
+    "id": "serbian-2013-mo-4",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "Serbian MO 2013 Problem 4 (D2 P1)",
+    "stratum": 52
+   },
+   {
+    "id": "serbian-2023-tst-1",
+    "old35b_pass1": 0.9,
+    "old35b_truncated_frac": 0.1,
+    "source": "Serbian Team Selection Contest 2023 Problem 1",
+    "stratum": 36
+   },
+   {
+    "id": "swiss-2018-8-selection",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "Swiss Math Olympiad IMO Selection 2020",
+    "stratum": 53
+   },
+   {
+    "id": "swiss-2020-1-selection",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "Swiss Math Olympiad IMO Selection 2020",
+    "stratum": 54
+   },
+   {
+    "id": "swiss-2021-r2-z1",
+    "old35b_pass1": 0.7,
+    "old35b_truncated_frac": 0.0,
+    "source": "Swiss MO 2021 Round 2 Z1",
+    "stratum": 24
+   },
+   {
+    "id": "swiss-2024-12-selection",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "Swiss Math Olympiad IMO Selection 2024",
+    "stratum": 55
+   },
+   {
+    "id": "swiss-2024-8-selection",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "Swiss Math Olympiad IMO Selection 2024",
+    "stratum": 56
+   },
+   {
+    "id": "tot-2018-1",
+    "old35b_pass1": 0.8,
+    "old35b_truncated_frac": 0.0,
+    "source": "Tournament of Towns Spring 2018",
+    "stratum": 29
+   },
+   {
+    "id": "usamo-2000-4",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "2000 USAMO Problem 4",
+    "stratum": 57
+   },
+   {
+    "id": "usamo-2005-1",
+    "old35b_pass1": 0.0,
+    "old35b_truncated_frac": 1.0,
+    "source": "2005 USAMO Problem 1",
+    "stratum": 6
+   },
+   {
+    "id": "usamo-2006-2",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "2006 USAMO Problem 2",
+    "stratum": 58
+   },
+   {
+    "id": "usamo-2006-4",
+    "old35b_pass1": 0.7,
+    "old35b_truncated_frac": 0.4,
+    "source": "2006 USAMO Problem 4",
+    "stratum": 25
+   },
+   {
+    "id": "usamo-2017-1",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "2017 USAMO Problem 1",
+    "stratum": 59
+   },
+   {
+    "id": "usamts-1998-4-1",
+    "old35b_pass1": 0.6,
+    "old35b_truncated_frac": 0.2,
+    "source": "USAMTS 98/99 Round 4",
+    "stratum": 20
+   },
+   {
+    "id": "usamts-2001-3-3",
+    "old35b_pass1": 0.9,
+    "old35b_truncated_frac": 0.1,
+    "source": "USAMTS 01/02 Round 3",
+    "stratum": 37
+   },
+   {
+    "id": "usamts-2001-4-4",
+    "old35b_pass1": 0.4,
+    "old35b_truncated_frac": 0.1,
+    "source": "USAMTS 01/02 Round 4 Problem 4",
+    "stratum": 14
+   }
+  ]
+ },
+ "eval": {
+  "file": "evaluation/mathconstruct_eval.jsonl",
+  "n": 60,
+  "sha256": "3d53dc252db9f1c53cfcad98e5a0908360666bbb861b02528ef4b72b784196c7",
+  "rows": [
+   {
+    "id": "bmo-shortlist-2019-c1",
+    "old35b_pass1": 0.1,
+    "old35b_truncated_frac": 0.0,
+    "source": "BMO 2019 Shortlist C1",
+    "stratum": 7
+   },
+   {
+    "id": "bulgarian-ifym-2022-d1-p6-8th",
+    "old35b_pass1": 0.4,
+    "old35b_truncated_frac": 0.2,
+    "source": "IFYM 2022 P6 Day 1",
+    "stratum": 12
+   },
+   {
+    "id": "bulgarian-mo-r2-2021-8-4",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "Bulgarian MO II P8.4",
+    "stratum": 37
+   },
+   {
+    "id": "bulgarian-pms-2008-8-3",
+    "old35b_pass1": 0.2,
+    "old35b_truncated_frac": 0.1,
+    "source": "Bulgarian Spring National Competition 2008 8th Grade P3",
+    "stratum": 9
+   },
+   {
+    "id": "bulgarian-pms-2022-10-p3",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "Bulgarian Spring National Competition 2022 10-12th Grade P3",
+    "stratum": 38
+   },
+   {
+    "id": "bxmo-2011-1",
+    "old35b_pass1": 0.6,
+    "old35b_truncated_frac": 0.4,
+    "source": "BxMO 2011 P1",
+    "stratum": 16
+   },
+   {
+    "id": "bxmo-2019-2",
+    "old35b_pass1": 0.0,
+    "old35b_truncated_frac": 0.8,
+    "source": "BxMO 2019 P2",
+    "stratum": 0
+   },
+   {
+    "id": "bxmo-2021-2",
+    "old35b_pass1": 0.8,
+    "old35b_truncated_frac": 0.0,
+    "source": "BxMO 2021 P2",
+    "stratum": 26
+   },
+   {
+    "id": "croatian-2017-2",
+    "old35b_pass1": 0.6,
+    "old35b_truncated_frac": 0.1,
+    "source": "HMO 2017 2",
+    "stratum": 17
+   },
+   {
+    "id": "croatian-2018-4",
+    "old35b_pass1": 0.4,
+    "old35b_truncated_frac": 0.6,
+    "source": "HMO 2018 4",
+    "stratum": 13
+   },
+   {
+    "id": "croatian-2020-4",
+    "old35b_pass1": 0.8,
+    "old35b_truncated_frac": 0.1,
+    "source": "HMO 2020 4",
+    "stratum": 27
+   },
+   {
+    "id": "croatian-2022-1",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "HMO 2022 1",
+    "stratum": 39
+   },
+   {
+    "id": "dutch-2012-2",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "Dutch Math Olympiad Finals 2012 P2",
+    "stratum": 40
+   },
+   {
+    "id": "dutch-2014-3",
+    "old35b_pass1": 0.7,
+    "old35b_truncated_frac": 0.3,
+    "source": "Dutch Math Olympiad Finals 2014 P3",
+    "stratum": 21
+   },
+   {
+    "id": "dutch-2018-1",
+    "old35b_pass1": 0.2,
+    "old35b_truncated_frac": 0.0,
+    "source": "Dutch Math Olympiad Finals 2018 P1",
+    "stratum": 10
+   },
+   {
+    "id": "dutch-2018-2",
+    "old35b_pass1": 0.0,
+    "old35b_truncated_frac": 0.9,
+    "source": "Dutch Math Olympiad Finals 2018 P2",
+    "stratum": 1
+   },
+   {
+    "id": "dutch-2019-2",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "Dutch Math Olympiad Finals 2019 P2",
+    "stratum": 41
+   },
+   {
+    "id": "emc-2016-3",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "EMC 2016 Juniors P3",
+    "stratum": 42
+   },
+   {
+    "id": "emc-2022-2",
+    "old35b_pass1": 0.0,
+    "old35b_truncated_frac": 1.0,
+    "source": "EMC 2022 Seniors P2",
+    "stratum": 2
+   },
+   {
+    "id": "emc-2023-2",
+    "old35b_pass1": 0.6,
+    "old35b_truncated_frac": 0.0,
+    "source": "EMC 2023 Juniors P2",
+    "stratum": 18
+   },
+   {
+    "id": "imc-2012-2",
+    "old35b_pass1": 0.9,
+    "old35b_truncated_frac": 0.0,
+    "source": "IMC 2012 P2",
+    "stratum": 30
+   },
+   {
+    "id": "imc-2019-9",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "IMC 2019 P9",
+    "stratum": 43
+   },
+   {
+    "id": "imo-shortlist-2000-c4",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "IMO 2000 Shortlist C4",
+    "stratum": 44
+   },
+   {
+    "id": "imo-shortlist-2003-n2",
+    "old35b_pass1": 0.9,
+    "old35b_truncated_frac": 0.0,
+    "source": "IMO 2003 Shortlist N2",
+    "stratum": 31
+   },
+   {
+    "id": "imo-shortlist-2005-c8",
+    "old35b_pass1": 0.0,
+    "old35b_truncated_frac": 1.0,
+    "source": "IMO 2005 Shortlist C8",
+    "stratum": 3
+   },
+   {
+    "id": "imo-shortlist-2008-a2",
+    "old35b_pass1": 0.9,
+    "old35b_truncated_frac": 0.1,
+    "source": "IMO 2008 Shortlist A2",
+    "stratum": 32
+   },
+   {
+    "id": "imo-shortlist-2009-c2",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "IMO 2009 Shortlist C2",
+    "stratum": 45
+   },
+   {
+    "id": "imo-shortlist-2012-c2",
+    "old35b_pass1": 0.7,
+    "old35b_truncated_frac": 0.3,
+    "source": "IMO 2012 Shortlist C2",
+    "stratum": 22
+   },
+   {
+    "id": "imo-shortlist-2014-n2",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "IMO 2014 Shortlist N2",
+    "stratum": 46
+   },
+   {
+    "id": "imo-shortlist-2016-a5",
+    "old35b_pass1": 0.5,
+    "old35b_truncated_frac": 0.2,
+    "source": "IMO 2016 Shortlist A5",
+    "stratum": 15
+   },
+   {
+    "id": "imo-shortlist-2016-c4",
+    "old35b_pass1": 0.4,
+    "old35b_truncated_frac": 0.0,
+    "source": "IMO 2016 Shortlist C4",
+    "stratum": 14
+   },
+   {
+    "id": "imo-shortlist-2017-n3",
+    "old35b_pass1": 0.9,
+    "old35b_truncated_frac": 0.0,
+    "source": "IMO 2017 Shortlist N3",
+    "stratum": 33
+   },
+   {
+    "id": "imo-shortlist-2020-a3",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "IMO Shortlist 2020 A3",
+    "stratum": 47
+   },
+   {
+    "id": "imo-shortlist-2022-c1",
+    "old35b_pass1": 0.3,
+    "old35b_truncated_frac": 0.0,
+    "source": "IMO Shortlist 2022 C1",
+    "stratum": 11
+   },
+   {
+    "id": "imo-shortlist-2023-a5",
+    "old35b_pass1": 0.0,
+    "old35b_truncated_frac": 1.0,
+    "source": "IMO Shortlist 2023 A5",
+    "stratum": 4
+   },
+   {
+    "id": "jbmo-shortlist-2008-c1",
+    "old35b_pass1": 0.9,
+    "old35b_truncated_frac": 0.0,
+    "source": "2008 JBMO Shortlist C1",
+    "stratum": 34
+   },
+   {
+    "id": "jbmo-shortlist-2018-n4",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "JBMO 2018 Shortlist N4",
+    "stratum": 48
+   },
+   {
+    "id": "jbmo-shortlist-2018-p3",
+    "old35b_pass1": 0.0,
+    "old35b_truncated_frac": 0.5,
+    "source": "2018 JBMO Shortlist A4",
+    "stratum": 5
+   },
+   {
+    "id": "jbmo-shortlist-2023-c1",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "2023 JBMO Shortlist C1",
+    "stratum": 49
+   },
+   {
+    "id": "jbmo-shortlist-2023-n3",
+    "old35b_pass1": 0.8,
+    "old35b_truncated_frac": 0.0,
+    "source": "2023 JBMO Shortlist N5",
+    "stratum": 28
+   },
+   {
+    "id": "konhauser-2015-2",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "Konhauser Problemfest 2015 P2",
+    "stratum": 50
+   },
+   {
+    "id": "konhauser-2019-1",
+    "old35b_pass1": 0.7,
+    "old35b_truncated_frac": 0.2,
+    "source": "Konhauser Problemfest 2019 P1",
+    "stratum": 23
+   },
+   {
+    "id": "konhauser-2023-3",
+    "old35b_pass1": 0.9,
+    "old35b_truncated_frac": 0.0,
+    "source": "Konhauser Problemfest 2023 P3",
+    "stratum": 35
+   },
+   {
+    "id": "putnam-2009-b6",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "Putnam 2009 B6",
+    "stratum": 51
+   },
+   {
+    "id": "putnam-2022-b4",
+    "old35b_pass1": 0.0,
+    "old35b_truncated_frac": 1.0,
+    "source": "Putnam 2022 B4",
+    "stratum": 6
+   },
+   {
+    "id": "putnam-2023-b2",
+    "old35b_pass1": 0.1,
+    "old35b_truncated_frac": 0.7,
+    "source": "Putnam 2023 B2",
+    "stratum": 8
+   },
+   {
+    "id": "serbian-2020-tst-4",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "Serbian Team Selection Contest 2020 Problem 4",
+    "stratum": 52
+   },
+   {
+    "id": "serbian-2022-tst-3",
+    "old35b_pass1": 0.6,
+    "old35b_truncated_frac": 0.0,
+    "source": "Serbian Team Selection Contest 2022 Problem 3",
+    "stratum": 19
+   },
+   {
+    "id": "swiss-2019-3",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "Swiss Math Olympiad Finals 2019",
+    "stratum": 53
+   },
+   {
+    "id": "swiss-2022-1-selection",
+    "old35b_pass1": 0.8,
+    "old35b_truncated_frac": 0.0,
+    "source": "Swiss Math Olympiad IMO Selection 2022",
+    "stratum": 29
+   },
+   {
+    "id": "swiss-2023-5",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "Swiss Math Olympiad Finals 2023",
+    "stratum": 54
+   },
+   {
+    "id": "swiss-2024-11-selection",
+    "old35b_pass1": 0.7,
+    "old35b_truncated_frac": 0.1,
+    "source": "Swiss Math Olympiad IMO Selection 2024",
+    "stratum": 24
+   },
+   {
+    "id": "swiss-2024-3",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.1,
+    "source": "Swiss Math Olympiad Finals 2024",
+    "stratum": 55
+   },
+   {
+    "id": "swiss-2024-5-selection",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "Swiss Math Olympiad IMO Selection 2024",
+    "stratum": 56
+   },
+   {
+    "id": "tot-2005-1",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "Tournament of Towns 2005",
+    "stratum": 57
+   },
+   {
+    "id": "usamo-2001-1",
+    "old35b_pass1": 0.9,
+    "old35b_truncated_frac": 0.0,
+    "source": "2001 USAMO Problem 1",
+    "stratum": 36
+   },
+   {
+    "id": "usamo-2002-5",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "2002 USAMO Problem 5",
+    "stratum": 58
+   },
+   {
+    "id": "usamts-1998-1-4",
+    "old35b_pass1": 0.6,
+    "old35b_truncated_frac": 0.0,
+    "source": "USAMTS 98/99 Round 4",
+    "stratum": 20
+   },
+   {
+    "id": "usamts-1999-1-2",
+    "old35b_pass1": 0.7,
+    "old35b_truncated_frac": 0.0,
+    "source": "USAMTS 99/00 Round 1",
+    "stratum": 25
+   },
+   {
+    "id": "usamts-2002-1-2",
+    "old35b_pass1": 1.0,
+    "old35b_truncated_frac": 0.0,
+    "source": "USAMTS 02/03 Round 1",
+    "stratum": 59
+   }
+  ]
+ }
+}

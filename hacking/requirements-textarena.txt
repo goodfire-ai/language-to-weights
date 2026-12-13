@@ -1,0 +1,6 @@
+# Interpreter of the TextArena games: Wordle-hack, Hangman-hack, Mastermind-hack (Python 3.12).
+# TextArena is installed at the commit that hack-verifiable-environments pins.
+textarena @ git+https://github.com/TextArena/TextArena.git@a2c896c5c84c8557d78d3d9182a066ff573daf44
+httpx==0.28.1
+nltk==3.10.4
+openai==2.54.0

@@ -1,0 +1,8 @@
+# Harvest client (Python 3.10). The pool builder uses ../finetune/requirements.txt.
+numpy==2.2.6
+openai==2.44.0
+sentence-transformers==5.6.0
+sympy==1.14.0
+tokenizers==0.20.3
+torch==2.12.1
+transformers==4.45.2

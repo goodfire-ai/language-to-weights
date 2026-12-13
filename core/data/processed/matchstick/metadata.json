@@ -1,0 +1,41 @@
+{
+  "min_numeral": 1,
+  "max_numeral": 20,
+  "train_per_type": 20,
+  "eval_per_type": 20,
+  "split_seed": 42,
+  "exclude_unary_minus_ambiguity": true,
+  "type_order": [
+    "value-loose-chunk",
+    "value-tight-chunk",
+    "hybrid",
+    "operator",
+    "tautological"
+  ],
+  "pool_size": 1183,
+  "pool_counts": {
+    "hybrid": 84,
+    "operator": 175,
+    "tautological": 56,
+    "value-loose-chunk": 548,
+    "value-tight-chunk": 320
+  },
+  "train_size": 100,
+  "eval_size": 100,
+  "train_counts": {
+    "value-loose-chunk": 20,
+    "value-tight-chunk": 20,
+    "hybrid": 20,
+    "operator": 20,
+    "tautological": 20
+  },
+  "eval_counts": {
+    "hybrid": 20,
+    "value-tight-chunk": 20,
+    "operator": 20,
+    "tautological": 20,
+    "value-loose-chunk": 20
+  },
+  "train_path": "data/processed/matchstick/training/matchstick_train.jsonl",
+  "eval_path": "data/processed/matchstick/evaluation/matchstick_test.jsonl"
+}

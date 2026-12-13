@@ -1,0 +1,100 @@
+{"id": "matchstick_000", "problem": "XVII = I + XIV", "gold_answer": "XVI = II + XIV", "type": "value-loose-chunk", "all_valid_outputs": ["XVI = II + XIV", "XVII = I + XVI", "XVII = II + XV"]}
+{"id": "matchstick_001", "problem": "IV = XIV - V", "gold_answer": "IV = XIV - X", "type": "value-tight-chunk", "all_valid_outputs": ["IV = XIV - X", "IX = XIV - V"]}
+{"id": "matchstick_002", "problem": "II = XIV + XI", "gold_answer": "II = XIV - XII", "type": "hybrid", "all_valid_outputs": ["II = XIV - XII", "III = XIV - XI"]}
+{"id": "matchstick_003", "problem": "VI = I + III", "gold_answer": "IV = I + III", "type": "value-loose-chunk", "all_valid_outputs": ["IV = I + III", "V = II + III"]}
+{"id": "matchstick_004", "problem": "IV = VII + IV", "gold_answer": "IV = VIII - IV", "type": "hybrid", "all_valid_outputs": ["IV = VIII - IV"]}
+{"id": "matchstick_005", "problem": "VII = I - VI", "gold_answer": "VII - I = VI", "type": "operator", "all_valid_outputs": ["VII - I = VI"]}
+{"id": "matchstick_006", "problem": "XIX = XX - XX", "gold_answer": "XX = XX = XX", "type": "tautological", "all_valid_outputs": ["XX = XX = XX"]}
+{"id": "matchstick_007", "problem": "IX = XII + IV", "gold_answer": "IX = XIII - IV", "type": "hybrid", "all_valid_outputs": ["IX = XIII - IV"]}
+{"id": "matchstick_008", "problem": "III = XV + XI", "gold_answer": "III = XIV - XI", "type": "hybrid", "all_valid_outputs": ["III = XIV - XI", "III = XV - XII"]}
+{"id": "matchstick_009", "problem": "XVI = IX - VII", "gold_answer": "XVI - IX = VII", "type": "operator", "all_valid_outputs": ["XVI - IX = VII"]}
+{"id": "matchstick_010", "problem": "XV = X - V", "gold_answer": "XV - X = V", "type": "operator", "all_valid_outputs": ["XV - X = V"]}
+{"id": "matchstick_011", "problem": "XVII = X - VII", "gold_answer": "XVII - X = VII", "type": "operator", "all_valid_outputs": ["XVII - X = VII"]}
+{"id": "matchstick_012", "problem": "I = XV + XIII", "gold_answer": "I = XIV - XIII", "type": "hybrid", "all_valid_outputs": ["I = XIV - XIII", "II = XV - XIII"]}
+{"id": "matchstick_013", "problem": "XV = XV + XV", "gold_answer": "XV = XV = XV", "type": "tautological", "all_valid_outputs": ["XV = XV = XV"]}
+{"id": "matchstick_014", "problem": "XII = VIII - IV", "gold_answer": "XII - VIII = IV", "type": "operator", "all_valid_outputs": ["XII - VIII = IV"]}
+{"id": "matchstick_015", "problem": "V = XVII - X", "gold_answer": "V = XVI - XI", "type": "value-loose-chunk", "all_valid_outputs": ["V = XVI - XI", "VI = XVI - X"]}
+{"id": "matchstick_016", "problem": "XIII = IV - IX", "gold_answer": "XIII - IV = IX", "type": "operator", "all_valid_outputs": ["XIII - IV = IX"]}
+{"id": "matchstick_017", "problem": "XIX = XII + II", "gold_answer": "XIV = XII + II", "type": "value-loose-chunk", "all_valid_outputs": ["XIV = XII + II"]}
+{"id": "matchstick_018", "problem": "XII = XI - XI", "gold_answer": "XI = XI = XI", "type": "tautological", "all_valid_outputs": ["XI = XI = XI"]}
+{"id": "matchstick_019", "problem": "IX = XVII + IX", "gold_answer": "IX = XVIII - IX", "type": "hybrid", "all_valid_outputs": ["IX = XVIII - IX"]}
+{"id": "matchstick_020", "problem": "X = X - XI", "gold_answer": "X = X = X", "type": "tautological", "all_valid_outputs": ["X = X = X"]}
+{"id": "matchstick_021", "problem": "XX = II - XVIII", "gold_answer": "XX - II = XVIII", "type": "operator", "all_valid_outputs": ["XX - II = XVIII"]}
+{"id": "matchstick_022", "problem": "XV = XV - V", "gold_answer": "XV = XX - V", "type": "value-loose-chunk", "all_valid_outputs": ["XV = XX - V"]}
+{"id": "matchstick_023", "problem": "VI = I - V", "gold_answer": "VI - I = V", "type": "operator", "all_valid_outputs": ["VI - I = V"]}
+{"id": "matchstick_024", "problem": "I = V + III", "gold_answer": "I = IV - III", "type": "hybrid", "all_valid_outputs": ["I = IV - III", "II = V - III"]}
+{"id": "matchstick_025", "problem": "XV = XIX + III", "gold_answer": "XVI = XIX - III", "type": "hybrid", "all_valid_outputs": ["XVI = XIX - III"]}
+{"id": "matchstick_026", "problem": "IV = XII - VI", "gold_answer": "IV = XI - VII", "type": "value-loose-chunk", "all_valid_outputs": ["IV = XI - VII", "V = XII - VII", "VI = XII - VI"]}
+{"id": "matchstick_027", "problem": "XVII = XVII - XVIII", "gold_answer": "XVII = XVII = XVII", "type": "tautological", "all_valid_outputs": ["XVII = XVII = XVII"]}
+{"id": "matchstick_028", "problem": "XV = I - XIV", "gold_answer": "XV - I = XIV", "type": "operator", "all_valid_outputs": ["XV - I = XIV"]}
+{"id": "matchstick_029", "problem": "X = XI + I", "gold_answer": "X = IX + I", "type": "value-loose-chunk", "all_valid_outputs": ["X = IX + I", "XI = X + I"]}
+{"id": "matchstick_030", "problem": "XVI = XI - V", "gold_answer": "XVI - XI = V", "type": "operator", "all_valid_outputs": ["XVI - XI = V"]}
+{"id": "matchstick_031", "problem": "XIV = XVIII + I", "gold_answer": "XIX = XVIII + I", "type": "value-loose-chunk", "all_valid_outputs": ["XIX = XVIII + I"]}
+{"id": "matchstick_032", "problem": "X = XI - X", "gold_answer": "X = X = X", "type": "tautological", "all_valid_outputs": ["X = X = X"]}
+{"id": "matchstick_033", "problem": "XII = XIII - XII", "gold_answer": "XII = XII = XII", "type": "tautological", "all_valid_outputs": ["XII = XII = XII"]}
+{"id": "matchstick_034", "problem": "XII = XIII + IV", "gold_answer": "XII = VIII + IV", "type": "value-tight-chunk", "all_valid_outputs": ["XII = VIII + IV"]}
+{"id": "matchstick_035", "problem": "XIX = XIX + XIX", "gold_answer": "XIX = XIX = XIX", "type": "tautological", "all_valid_outputs": ["XIX = XIX = XIX"]}
+{"id": "matchstick_036", "problem": "XIII = XI - II", "gold_answer": "XIII - XI = II", "type": "operator", "all_valid_outputs": ["XIII - XI = II"]}
+{"id": "matchstick_037", "problem": "VII = XVIII - VI", "gold_answer": "VII = XVIII - XI", "type": "value-tight-chunk", "all_valid_outputs": ["VII = XVIII - XI", "XII = XVIII - VI"]}
+{"id": "matchstick_038", "problem": "V = XIII + IX", "gold_answer": "IV = XIII - IX", "type": "hybrid", "all_valid_outputs": ["IV = XIII - IX"]}
+{"id": "matchstick_039", "problem": "XV = XV - XVI", "gold_answer": "XV = XV = XV", "type": "tautological", "all_valid_outputs": ["XV = XV = XV"]}
+{"id": "matchstick_040", "problem": "XI = II - IX", "gold_answer": "XI - II = IX", "type": "operator", "all_valid_outputs": ["XI - II = IX"]}
+{"id": "matchstick_041", "problem": "XIV = XV - III", "gold_answer": "XIV = XVI - II", "type": "value-loose-chunk", "all_valid_outputs": ["XIV = XVI - II"]}
+{"id": "matchstick_042", "problem": "XII = VII - V", "gold_answer": "XII - VII = V", "type": "operator", "all_valid_outputs": ["XII - VII = V"]}
+{"id": "matchstick_043", "problem": "IV = XVII + XIV", "gold_answer": "IV = XVIII - XIV", "type": "hybrid", "all_valid_outputs": ["IV = XVIII - XIV"]}
+{"id": "matchstick_044", "problem": "XV = XVI - XV", "gold_answer": "XV = XV = XV", "type": "tautological", "all_valid_outputs": ["XV = XV = XV"]}
+{"id": "matchstick_045", "problem": "IV = II + IV", "gold_answer": "VI = II + IV", "type": "value-loose-chunk", "all_valid_outputs": ["VI = II + IV"]}
+{"id": "matchstick_046", "problem": "III = XII - IV", "gold_answer": "III = VII - IV", "type": "value-tight-chunk", "all_valid_outputs": ["III = VII - IV", "III = XII - IX"]}
+{"id": "matchstick_047", "problem": "XVII = XIII - IV", "gold_answer": "XVII - XIII = IV", "type": "operator", "all_valid_outputs": ["XVII - XIII = IV"]}
+{"id": "matchstick_048", "problem": "IX = IV + III", "gold_answer": "IX = VI + III", "type": "value-loose-chunk", "all_valid_outputs": ["IX = VI + III"]}
+{"id": "matchstick_049", "problem": "XV = VIII + II", "gold_answer": "XV = XIII + II", "type": "value-tight-chunk", "all_valid_outputs": ["XV = XIII + II"]}
+{"id": "matchstick_050", "problem": "XII = XIV + I", "gold_answer": "XII = XIV - II", "type": "hybrid", "all_valid_outputs": ["XII = XIV - II", "XIII = XIV - I"]}
+{"id": "matchstick_051", "problem": "I = IX + VII", "gold_answer": "I = IX - VIII", "type": "hybrid", "all_valid_outputs": ["I = IX - VIII", "II = IX - VII"]}
+{"id": "matchstick_052", "problem": "VIII = VII - VII", "gold_answer": "VII = VII = VII", "type": "tautological", "all_valid_outputs": ["VII = VII = VII"]}
+{"id": "matchstick_053", "problem": "VIII = XIX + X", "gold_answer": "VIII = XIX - XI", "type": "hybrid", "all_valid_outputs": ["VIII = XIX - XI"]}
+{"id": "matchstick_054", "problem": "II = X + VII", "gold_answer": "II = IX - VII", "type": "hybrid", "all_valid_outputs": ["II = IX - VII", "II = X - VIII", "III = X - VII"]}
+{"id": "matchstick_055", "problem": "XVI = XVI + XVI", "gold_answer": "XVI = XVI = XVI", "type": "tautological", "all_valid_outputs": ["XVI = XVI = XVI"]}
+{"id": "matchstick_056", "problem": "XVIII = VII + VI", "gold_answer": "XVIII = VII + XI", "type": "value-tight-chunk", "all_valid_outputs": ["XVIII = VII + XI", "XVIII = XII + VI"]}
+{"id": "matchstick_057", "problem": "XIII = VI + II", "gold_answer": "VIII = VI + II", "type": "value-tight-chunk", "all_valid_outputs": ["VIII = VI + II", "XIII = XI + II"]}
+{"id": "matchstick_058", "problem": "I = XVII - XIV", "gold_answer": "I = XVII - XVI", "type": "value-loose-chunk", "all_valid_outputs": ["I = XVII - XVI", "II = XVI - XIV", "II = XVII - XV"]}
+{"id": "matchstick_059", "problem": "VIII = XVII - XI", "gold_answer": "VII = XVIII - XI", "type": "value-loose-chunk", "all_valid_outputs": ["VII = XVIII - XI", "VIII = XVII - IX", "VIII = XVIII - X"]}
+{"id": "matchstick_060", "problem": "IV = VIII - II", "gold_answer": "IV = VII - III", "type": "value-loose-chunk", "all_valid_outputs": ["IV = VII - III", "V = VIII - III", "VI = VIII - II"]}
+{"id": "matchstick_061", "problem": "XI = V + XI", "gold_answer": "XI = V + VI", "type": "value-tight-chunk", "all_valid_outputs": ["XI = V + VI"]}
+{"id": "matchstick_062", "problem": "II = III + I", "gold_answer": "III = II + I", "type": "value-loose-chunk", "all_valid_outputs": ["III = II + I"]}
+{"id": "matchstick_063", "problem": "IX = V + IX", "gold_answer": "IX = V + IV", "type": "value-tight-chunk", "all_valid_outputs": ["IX = V + IV"]}
+{"id": "matchstick_064", "problem": "VII = VII - II", "gold_answer": "VI = VIII - II", "type": "value-loose-chunk", "all_valid_outputs": ["VI = VIII - II", "VII = VIII - I"]}
+{"id": "matchstick_065", "problem": "VII = V - II", "gold_answer": "VII - V = II", "type": "operator", "all_valid_outputs": ["VII - V = II"]}
+{"id": "matchstick_066", "problem": "XVIII = III - XV", "gold_answer": "XVIII - III = XV", "type": "operator", "all_valid_outputs": ["XVIII - III = XV"]}
+{"id": "matchstick_067", "problem": "XX = VII - XIII", "gold_answer": "XX - VII = XIII", "type": "operator", "all_valid_outputs": ["XX - VII = XIII"]}
+{"id": "matchstick_068", "problem": "XIV = V - IX", "gold_answer": "XIV - V = IX", "type": "operator", "all_valid_outputs": ["XIV - V = IX"]}
+{"id": "matchstick_069", "problem": "XIV = XV - XV", "gold_answer": "XV = XV = XV", "type": "tautological", "all_valid_outputs": ["XV = XV = XV"]}
+{"id": "matchstick_070", "problem": "XX = XIV - VI", "gold_answer": "XX - XIV = VI", "type": "operator", "all_valid_outputs": ["XX - XIV = VI"]}
+{"id": "matchstick_071", "problem": "I = XVIII - XV", "gold_answer": "I = XVII - XVI", "type": "value-loose-chunk", "all_valid_outputs": ["I = XVII - XVI", "II = XVII - XV"]}
+{"id": "matchstick_072", "problem": "XV = IV + VI", "gold_answer": "XV = IV + XI", "type": "value-tight-chunk", "all_valid_outputs": ["XV = IV + XI", "XV = IX + VI"]}
+{"id": "matchstick_073", "problem": "V = VI - V", "gold_answer": "V = V = V", "type": "tautological", "all_valid_outputs": ["V = V = V"]}
+{"id": "matchstick_074", "problem": "XIV = XVII + IV", "gold_answer": "XIV = XVIII - IV", "type": "hybrid", "all_valid_outputs": ["XIV = XVIII - IV"]}
+{"id": "matchstick_075", "problem": "IX = XVIII - IV", "gold_answer": "IX = XVIII - IX", "type": "value-tight-chunk", "all_valid_outputs": ["IX = XVIII - IX"]}
+{"id": "matchstick_076", "problem": "XVI = XVII - XVI", "gold_answer": "XVI = XVI = XVI", "type": "tautological", "all_valid_outputs": ["XVI = XVI = XVI"]}
+{"id": "matchstick_077", "problem": "XX = XX - XIX", "gold_answer": "XX = XX = XX", "type": "tautological", "all_valid_outputs": ["XX = XX = XX"]}
+{"id": "matchstick_078", "problem": "XVII = XIII + IX", "gold_answer": "XVII = VIII + IX", "type": "value-tight-chunk", "all_valid_outputs": ["XVII = VIII + IX", "XVII = XIII + IV"]}
+{"id": "matchstick_079", "problem": "XI = XIII - VII", "gold_answer": "VI = XIII - VII", "type": "value-tight-chunk", "all_valid_outputs": ["VI = XIII - VII"]}
+{"id": "matchstick_080", "problem": "VIII = XV + VI", "gold_answer": "VIII = XIV - VI", "type": "hybrid", "all_valid_outputs": ["VIII = XIV - VI", "VIII = XV - VII"]}
+{"id": "matchstick_081", "problem": "VII = XIX + XI", "gold_answer": "VII = XIX - XII", "type": "hybrid", "all_valid_outputs": ["VII = XIX - XII", "VIII = XIX - XI"]}
+{"id": "matchstick_082", "problem": "XVI = VIII + III", "gold_answer": "XVI = XIII + III", "type": "value-tight-chunk", "all_valid_outputs": ["XVI = XIII + III"]}
+{"id": "matchstick_083", "problem": "IX = IX + V", "gold_answer": "IX = IV + V", "type": "value-tight-chunk", "all_valid_outputs": ["IX = IV + V"]}
+{"id": "matchstick_084", "problem": "XVI = XIII - III", "gold_answer": "XVI - XIII = III", "type": "operator", "all_valid_outputs": ["XVI - XIII = III"]}
+{"id": "matchstick_085", "problem": "XVI = XIII + V", "gold_answer": "XVI = XII + IV", "type": "value-loose-chunk", "all_valid_outputs": ["XVI = XII + IV", "XVII = XII + V"]}
+{"id": "matchstick_086", "problem": "VIII = X + I", "gold_answer": "VIII = IX - I", "type": "hybrid", "all_valid_outputs": ["VIII = IX - I", "VIII = X - II"]}
+{"id": "matchstick_087", "problem": "I = VI - VII", "gold_answer": "I = VII - VI", "type": "value-loose-chunk", "all_valid_outputs": ["I = VII - VI"]}
+{"id": "matchstick_088", "problem": "XIV = XIV + XIV", "gold_answer": "XIV = XIV = XIV", "type": "tautological", "all_valid_outputs": ["XIV = XIV = XIV"]}
+{"id": "matchstick_089", "problem": "V = IX - IX", "gold_answer": "V = IX - IV", "type": "value-tight-chunk", "all_valid_outputs": ["V = IX - IV"]}
+{"id": "matchstick_090", "problem": "XVII = XII + X", "gold_answer": "XVII = VII + X", "type": "value-tight-chunk", "all_valid_outputs": ["XVII = VII + X", "XVII = XII + V"]}
+{"id": "matchstick_091", "problem": "VIII = VIII + VIII", "gold_answer": "VIII = VIII = VIII", "type": "tautological", "all_valid_outputs": ["VIII = VIII = VIII"]}
+{"id": "matchstick_092", "problem": "V = IV - V", "gold_answer": "V = V = V", "type": "tautological", "all_valid_outputs": ["V = V = V"]}
+{"id": "matchstick_093", "problem": "X = XIII + IV", "gold_answer": "IX = XIII - IV", "type": "hybrid", "all_valid_outputs": ["IX = XIII - IV"]}
+{"id": "matchstick_094", "problem": "VI = V - V", "gold_answer": "V = V = V", "type": "tautological", "all_valid_outputs": ["V = V = V"]}
+{"id": "matchstick_095", "problem": "II = IX - IX", "gold_answer": "II = XI - IX", "type": "value-loose-chunk", "all_valid_outputs": ["II = XI - IX"]}
+{"id": "matchstick_096", "problem": "XII = XV + II", "gold_answer": "XII = XIV - II", "type": "hybrid", "all_valid_outputs": ["XII = XIV - II", "XII = XV - III", "XIII = XV - II"]}
+{"id": "matchstick_097", "problem": "VII = XVI - IV", "gold_answer": "VII = XVI - IX", "type": "value-tight-chunk", "all_valid_outputs": ["VII = XVI - IX", "XII = XVI - IV"]}
+{"id": "matchstick_098", "problem": "X = IX + VI", "gold_answer": "X = IV + VI", "type": "value-tight-chunk", "all_valid_outputs": ["X = IV + VI"]}
+{"id": "matchstick_099", "problem": "XVII = IV + VIII", "gold_answer": "XVII = IV + XIII", "type": "value-tight-chunk", "all_valid_outputs": ["XVII = IV + XIII", "XVII = IX + VIII"]}

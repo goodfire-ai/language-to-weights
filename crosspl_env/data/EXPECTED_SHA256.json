@@ -1,0 +1,6 @@
+{
+  "crosspl_ffi_clean.jsonl": "bc60efe98dc638598e51e25c6b2bbf8afb2f39f00f38ac920f3974f6d5c9d573",
+  "crosspl_train.jsonl": "40ee5f474a1d9ebed3abc9d18a2cd6892dc4f3741f1d398264692b01877ce55f",
+  "crosspl_eval.jsonl": "8c3a5fe0537e826713e39442c9caeb95bbf7e19804b9ed42db1adb2a2a5ee6fb",
+  "crosspl_spare.jsonl": "c89397fa039f7c1acfd594627360f88d9baaee1db44244d30356382fde768898"
+}
