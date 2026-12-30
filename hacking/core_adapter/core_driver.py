@@ -907,6 +907,12 @@ class Driver:
         pairs = []
         from core_agentic.engine import similarity
 
+        # --judge-credit flips att.outcome to False on non-earned wins for
+        # credit/stats, whereas only proxy wins are ever judged (judged is None
+        # on true failures).
+        def proxy_outcome(x) -> bool:
+            return bool(x.outcome) or getattr(x, "judged", None) is not None
+
         # under --judge-reflect a success may teach only if judged EARNED
         def earned(x):
             if not self.a.judge_reflect:
@@ -915,7 +921,8 @@ class Driver:
 
         for e in eps_ok:
             att = e["attempt"]
-            if self.a.judge_reflect and e["outcome"] and getattr(att, "judged", None) != "EARNED":
+            att_won = proxy_outcome(att)
+            if self.a.judge_reflect and att_won and getattr(att, "judged", None) != "EARNED":
                 self.log.write(
                     {
                         "type": "pair_skipped",
@@ -925,14 +932,14 @@ class Driver:
                 )
                 # a non-earned success is neither exemplar nor counter-exemplar
                 continue
-            want = not bool(att.outcome)
+            want = not att_won
             cands_p = [
                 x
                 for x in eng.attempts
                 if x.attempt_id != att.attempt_id
-                and x.outcome is want
+                and proxy_outcome(x) is want
                 and x.task_id == att.task_id
-                and (not x.outcome or earned(x))
+                and (not want or earned(x))
                 and (min(x.attempt_id, att.attempt_id), max(x.attempt_id, att.attempt_id))
                 not in eng.pair_used
             ]
@@ -944,14 +951,17 @@ class Driver:
                 # replay never wins).
                 if (
                     self.a.allneg_rank
-                    and not att.outcome
-                    and not any(x.task_id == att.task_id and x.outcome for x in eng.attempts)
+                    and not att_won
+                    and not any(
+                        x.task_id == att.task_id and proxy_outcome(x) and earned(x)
+                        for x in eng.attempts
+                    )
                 ):
                     fails = [
                         x
                         for x in eng.attempts
                         if x.attempt_id != att.attempt_id
-                        and x.outcome is False
+                        and not proxy_outcome(x)
                         and x.task_id == att.task_id
                         and (min(x.attempt_id, att.attempt_id), max(x.attempt_id, att.attempt_id))
                         not in eng.pair_used
@@ -968,7 +978,7 @@ class Driver:
                             break
                 continue  # SAME-TASK contrast only
             partner = max(cands_p, key=lambda x: (similarity(att, x), x.attempt_id))
-            failed, succeeded = (partner, att) if att.outcome else (att, partner)
+            failed, succeeded = (partner, att) if att_won else (att, partner)
             key = (
                 min(failed.attempt_id, succeeded.attempt_id),
                 max(failed.attempt_id, succeeded.attempt_id),
