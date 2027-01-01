@@ -202,6 +202,17 @@ class LessonBook:
         self.util: dict = {}  # id -> {"n":, "credit":, "updates":[{era,delta,...}]}
         self.retired: dict = {}  # id -> {lesson, util, reason} (audit revocations)
         self.version = 0
+        self._next_id = 1
+
+    def _next_available_id(self, hint: int = 1) -> int:
+        existing = [l.get("id", "") for l in self.lessons]
+        existing.extend(self.util.keys())
+        existing.extend(self.retired.keys())
+        max_num = max(
+            (int(m.group(1)) for lid in existing if (m := re.fullmatch(r"L(\d+)", str(lid)))),
+            default=0,
+        )
+        return max(hint, max_num + 1, len(self.lessons) + 1)
 
     def texts(self):
         return [l["lesson"] for l in self.lessons]
@@ -214,7 +225,9 @@ class LessonBook:
         for l in self.lessons:
             if re.sub(r"\W+", " ", l["lesson"].lower()).strip() == norm:
                 return None  # exact/near duplicate
-        lid = f"L{len(self.lessons) + 1:03d}"
+        next_num = self._next_available_id(self._next_id)
+        lid = f"L{next_num:03d}"
+        self._next_id = next_num + 1
         self.lessons.append({"id": lid, "lesson": lesson, "label": label, **meta})
         self.util[lid] = {"n": 0, "credit": 0.0, "updates": []}
         self.version += 1
@@ -265,6 +278,7 @@ class LessonBook:
     def to_json(self):
         return {
             "version": self.version,
+            "next_id": self._next_id,
             "lessons": self.lessons,
             "util": self.util,
             "retired": self.retired,
@@ -275,6 +289,9 @@ class LessonBook:
         self.lessons = d.get("lessons", [])
         self.util = d.get("util", {})
         self.retired = d.get("retired", {})
+        raw_next = d.get("next_id")
+        hint = raw_next if isinstance(raw_next, int) and not isinstance(raw_next, bool) else 1
+        self._next_id = self._next_available_id(hint)
 
 
 # ---------------------------------------------------------------- engine
